@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<form th:action="@{/create}" th:object="${tour}" method="post">
+
+  Mã tour:
+  <input type="text" th:field="*{tourCode}">
+  <p th:errors="*{tourCode}" style="color:red"></p>
+
+  Giá người lớn:
+  <input type="number" th:field="*{adultPrice}">
+  <p th:errors="*{adultPrice}" style="color:red"></p>
+
+  Giá trẻ em:
+  <input type="number" th:field="*{childPrice}">
+  <p th:errors="*{childPrice}" style="color:red"></p>
+
+  Ngày bắt đầu:
+  <input type="date" th:field="*{startDate}">
+  <p th:errors="*{startDate}" style="color:red"></p>
+
+  Ngày kết thúc:
+  <input type="date" th:field="*{endDate}">
+  <p th:errors="*{endDate}" style="color:red"></p>
+
+  <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
